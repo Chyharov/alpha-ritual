@@ -5,7 +5,8 @@
         display: none;
     }
 
-    @include mq(desk) {
+    @include mq(tab) {
+        border-top: 1px solid var(--hoverColorDark);
         display: block;
         padding-top: 80px;
         padding-bottom: 144px;
