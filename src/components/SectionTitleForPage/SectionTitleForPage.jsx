@@ -2,10 +2,16 @@ import { Link } from 'react-router-dom';
 import s from './SectionTitleForPage.module.scss';
 import Line from '../../images/TitleForPage/Line6.svg';
 
-const SectionTitleForPage = ({title, backgroundImgMobile, link, prevTitle}) => {
+const SectionTitleForPage = ({title, backgroundImgMobile, backgroundImgTablet, link, prevTitle}) => {
 
   return (
-   <section style={{ backgroundImage: `url(${backgroundImgMobile})` }} className={s.sectionTitleForPage}>
+   <section
+     style={{
+       '--background-image-mobile': `url(${backgroundImgMobile})`,
+       '--background-image-tablet': backgroundImgTablet ? `url(${backgroundImgTablet})` : undefined,
+     }}
+     className={s.sectionTitleForPage}
+   >
         <div className='container'>
           <div className={s.titleContainer}>
           

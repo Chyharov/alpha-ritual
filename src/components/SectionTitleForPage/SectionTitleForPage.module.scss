@@ -1,12 +1,15 @@
 @import '../../sass/utils/mixin';
 
 .sectionTitleForPage {
+    background-image: var(--background-image-mobile);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     height: 478px;
 
-    @include mq(tab) {}
+    @media screen and (min-width: 768px) and (max-width: 1359px) {
+        background-image: var(--background-image-tablet, var(--background-image-mobile));
+    }
 
     @include mq(desk) {
         display: none;

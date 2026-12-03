@@ -3,6 +3,7 @@ import SectionTitleForPage from '../../components/SectionTitleForPage/SectionTit
 import SectionAboutCompany from 'components/SectionAboutCompany/SectionAboutCompany';
 import Footer from '../../components/Footer/Footer';
 import backgroundImgMobile from '../../images/aboutCompany/aboutCompanyBackgroundMob.jpg'
+import backgroundImgTablet from '../../images/aboutCompany/aboutCompanyBackgroundTab.jpg'
 
 const title = 'Про Компанію';
 
@@ -11,7 +12,7 @@ const AboutPage = () => {
     <>
       <Header />
         <main>
-        <SectionTitleForPage title={title} backgroundImgMobile={backgroundImgMobile} />
+        <SectionTitleForPage title={title} backgroundImgMobile={backgroundImgMobile} backgroundImgTablet={backgroundImgTablet} />
         <SectionAboutCompany />
         </main>
       <Footer />
