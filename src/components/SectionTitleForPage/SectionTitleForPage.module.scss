@@ -1,52 +1,54 @@
 @import '../../sass/utils/mixin';
 
 .sectionTitleForPage {
-    background-image: var(--background-image-mobile);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    height: 478px;
+  background-image: var(--background-image-mobile);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 478px;
 
-    @media screen and (min-width: 768px) and (max-width: 1359px) {
-        background-image: var(--background-image-tablet, var(--background-image-mobile));
-    }
+  @media screen and (min-width: 768px) and (max-width: 1359px) {
+    background-image: var(
+      --background-image-tablet,
+      var(--background-image-mobile)
+    );
+  }
 
-    @include mq(desk) {
-        display: none;
-    }
+  @include mq(desk) {
+    display: none;
+  }
 }
 
 .titleLine {
-    width: 20px;
-    height: 20px;
-    margin-right: 12px;
-    margin-left: 12px;
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+  margin-left: 12px;
 }
 
 .titleContainer {
-    padding: 8px;
-    display: flex;
-    margin-bottom: 288px;
+  padding: 8px;
+  display: flex;
+  margin-bottom: 288px;
 
-    @include mq(desk) {
-        display: none;
-    }
+  @include mq(desk) {
+    display: none;
+  }
 }
 
 .descriptionTitleForPage,
 .linkTitleForPage,
 .prevPage {
-    font-family: Open Sans Regular;
-    font-size: 14px;
-    line-height: 1.43;
+  font-family: Open Sans Regular;
+  font-size: 14px;
+  line-height: 1.43;
 }
-
 
 .linkTitleForPage,
 .prevPage {
-    color: var(--secondaryTextColor);
+  color: var(--secondaryTextColor);
 }
 
 .descriptionTitleForPage {
-    color: var(--hoverColor);
+  color: var(--hoverColor);
 }
