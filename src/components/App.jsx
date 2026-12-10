@@ -1,6 +1,7 @@
 import React, { lazy, Suspense, useLayoutEffect } from 'react';
 import Loader from 'components/Loader/Loader';
 import { Routes, Route, useLocation } from 'react-router-dom';
+import { Seo } from 'components/Seo/Seo';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -43,6 +44,7 @@ const CrossesGalleryPage = lazy(() => import('pages/CrossesGalleryPage/CrossesGa
 export const App = () => {
   return (
     <>
+      <Seo />
       <ScrollToTop />
       <Suspense fallback={<Loader />}>
         <Routes>
