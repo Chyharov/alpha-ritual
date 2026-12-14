@@ -2,12 +2,9 @@
 
 .sectionTitleForMainPageDesktop {
     display: none;
-
-    @include mq(tab) {
-        display: block;
-    }
-
+    
     @include mq(desk) {
+        display: block;
         padding-top: 43px;
         padding-left: 80px;
         padding-right: 80px;

@@ -14,7 +14,7 @@
     );
   }
 
-  @include mq(desk) {
+  @include mq(tab) {
     display: none;
   }
 }
