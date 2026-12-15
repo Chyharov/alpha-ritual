@@ -4,10 +4,10 @@
     display: none;
 
     @include mq(tab) {
-        display: block;
-        padding-top: 43px;
-        padding-left: 80px;
-        padding-right: 80px;
+        display: flex;
+        position: relative;
+        padding-left: 60px;
+        padding-right: 60px;
         padding-bottom: 0px;
     }
 

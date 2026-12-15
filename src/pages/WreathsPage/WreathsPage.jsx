@@ -1,3 +1,4 @@
+import { useMediaQuery } from 'react-responsive';
 import Header from 'components/Header/Header';
 import SectionTitleForPage from 'components/SectionTitleForPage/SectionTitleForPage';
 import SectionTitleForPageTablet from 'components/SectionTitleForPageTablet/SectionTitleForPageTablet';
@@ -12,21 +13,28 @@ import Footer from 'components/Footer/Footer';
 
 const titleProps = {
   title: 'Вінки',
-  backgroundImgMobile: backgroundImgMobile,
   prevTitle: 'Додаткові послуги',
+  backgroundImgMobile: backgroundImgMobile,
   backgroundImgTablet: backgroundImgTablet,
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices'
 };
 
 const WreathsPage = () => {
+  const isTablet = useMediaQuery({ minWidth: 768, maxWidth: 1359.98 });
+  const isDesktop = useMediaQuery({ minWidth: 1360 });
+
   return (
     <>
       <Header />
         <main>
-        <SectionTitleForPage {...titleProps} />
-        <SectionTitleForPageTablet {...titleProps} />
-        <SectionTitleForMainPageDesktop {...titleProps} />
+        {isDesktop ? (
+          <SectionTitleForMainPageDesktop {...titleProps} />
+        ) : isTablet ? (
+          <SectionTitleForPageTablet {...titleProps} />
+        ) : (
+          <SectionTitleForPage {...titleProps} />
+        )}
         <SectionWreath />
         <SectionNeedHelp />
         <SectionMakingFuneralWreath />
