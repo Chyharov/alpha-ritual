@@ -1,110 +1,124 @@
 @import '../../sass/utils/mixin';
 
 .SectionTitleForPageTablet {
+  display: none;
+
+  @include mq(tab) {
+    display: block;
+    position: relative;
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-bottom: 0px;
+  }
+
+  @include mq(desk) {
     display: none;
-
-    @include mq(tab) {
-        display: flex;
-        position: relative;
-        padding-left: 60px;
-        padding-right: 60px;
-        padding-bottom: 0px;
-    }
-
-    @include mq(desk) {
-        display: none;
-    }
+  }
 }
 
 .linksContainer {
-    display: flex;
-    padding: 8px;
-    margin-bottom: 80px;
+    @include mq(tab) {
+  display: flex;
+  margin-bottom: 32px;
+    }
 }
 
 .titleLine {
-    width: 20px;
-    height: 20px;
-    margin-right: 12px;
-    margin-left: 12px;
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+  margin-left: 12px;
 }
 
 .bgimg {
-    @include mq(tab) {
-        display: flex;
-        justify-content: space-between;
-        border-bottom: 1px solid var(--secondaryTextColor);
-    }
+  @include mq(tab) {
+            position: relative;
+                background-image: none;
+                display: flex;
+                justify-content: space-between;
+                border-bottom: 1px solid var(--secondaryTextColor);
+                height: 600px;
+  }
 }
 
 .titleImg__container {
-    @include mq(tab) {
-        width: 528px;
+  @include mq(tab) {
+    z-index: 1;
+        width: 426px;
         margin-left: 0px;
-        margin-right: 0px;
-        padding-left: 0px;
-        padding-right: 0px;
-    }
+        align-items: flex-start;
+        padding: 0px;
+  }
 }
 
 .title__container {
-    @include mq(tab) {
-        width: 528px;
-        padding: 16px;
-        margin: 0px 0px 40px 0px;
-    }
+  @include mq(tab) {
+    width: 528px;
+    margin: 0px 0px 40px 0px;
+  }
 }
 
 .title {
-    @include mq(tab) {
-        font-family: Comfortaa Regular;
-        font-size: 48px;
-        line-height: 1.17;
-        color: var(--secondaryTextColor);
-        padding: 8px;
-        margin-top: 0px;
-    }
+  @include mq(tab) {
+    font-family: Comfortaa Regular;
+    font-size: 48px;
+    line-height: 1.17;
+    color: var(--secondaryTextColor);
+    padding: 8px;
+    margin-top: 0px;
+  }
 }
 
 .description {
-    @include mq(tab) {
-        font-family: Open Sans Regular;
-        font-size: 24px;
-        line-height: 1.17;
-        color: var(--secondaryTextColor);
-        padding: 8px;
-        margin-bottom: 0px;
-    }
+  @include mq(tab) {
+    font-family: Open Sans Regular;
+    font-size: 24px;
+    line-height: 1.17;
+    color: var(--secondaryTextColor);
+    padding: 8px;
+    margin-bottom: 0px;
+  }
 }
 
 .descriptionForTitle {
-    @include mq(tab) {
-        padding: 24px 24px 8px 24px;
-        margin-bottom: 40px;
-    }
+  @include mq(tab) {
+    padding: 8px;
+        margin-bottom: 32px;
+        width: 298px;
+  }
 }
 
 .lineContainer {
-    @include mq(tab) {
-        display: flex;
-        justify-content: space-between;
-        width: 528px;
-        padding: 0px 24px 16px 16px;
-    }
+  @include mq(tab) {
+    width: 100%;
+  }
 }
 
 .section__image {
-    @include mq(tab) {
-        margin-top: 16px;
-        width: 590px;
-        height: 570px;
-        margin-bottom: 80px;
-        z-index: 1;
-    }
+  @include mq(tab) {
+    margin-top: 16px;
+    width: 590px;
+    height: 570px;
+    margin-bottom: 80px;
+    z-index: 1;
+  }
 }
 
 .lineImage {
-    @include mq(tab) {
-        display: block;
-    }
+  @include mq(tab) {
+    display: block;
+        width: 220px;
+        margin-bottom: 32px;
+  }
+}
+
+.backgroundImgTablet {
+  @include mq(tab) {
+    position: absolute;
+    top: 140px;
+    right: 0px;
+    display: block;
+    width: 392px;
+    height: 432px;
+  }
 }

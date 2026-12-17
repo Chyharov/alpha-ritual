@@ -31,9 +31,9 @@ const SectionTitleForPageTablet = ({ prevTitle, title, backgroundImgTablet, prev
           </div>
           
         </div>
-        <img className="backgroundImgTablet" src={backgroundImgTablet} alt="section__image" />
+        <img className={s.backgroundImgTablet} src={backgroundImgTablet} alt="section__image" />
       </div>
-      <Blur style={{ width: '682px', height: '566px', top: '340px', left: '413px' }} />
+      <Blur style={{ width: '454px', height: '364px', top: '380px', left: '140px' }} />
     </section>
   );
 };
