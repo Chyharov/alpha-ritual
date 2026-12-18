@@ -1,8 +1,9 @@
 import Header from '../../components/Header/Header';
 import SectionTitleForPage from '../../components/SectionTitleForPage/SectionTitleForPage';
 import SectionTitleForDefaultPageDesktop from 'components/SectionTitleForDefaultPageDesktop/SectionTitleForDefaultPageDesktop';
-import backgroundImgDesktop from 'images/freshFlowersWreath/freshWreathsBackgroundDesktopUpdate.png';
 import backgroundImgMobile from '../../images/freshFlowersWreath/freshFlowersWreathBackgroundMob.jpg';
+import backgroundImgTablet from 'images/freshFlowersWreath/freshWreathsBackgroundDesktopUpdate.png';
+import backgroundImgDesktop from 'images/freshFlowersWreath/freshWreathsBackgroundDesktopUpdate.png';
 import SectionFreshFlowersWreath from 'components/SectionFreshFlowersWreath/SectionFreshFlowersWreath';
 import SectionFreshFlowersWreathDesktop from 'components/SectionFreshFlowersWreathDesktop/SectionFreshFlowersWreathDesktop';
 import SectionPreviewGalleyDesktop from 'components/SectionPreviewGalleyDesktop/SectionPreviewGalleyDesktop';
@@ -10,8 +11,9 @@ import Footer from 'components/Footer/Footer';
 
 const titleProps = {
   titleLink: 'Вінки',
-  backgroundImgMobile: backgroundImgMobile,
   prevTitleLink: 'Додаткові послуги',
+  backgroundImgMobile: backgroundImgMobile,
+  backgroundImgTablet: backgroundImgTablet,
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
   title: 'Вінок із живих квітів',
@@ -311,6 +313,7 @@ const FreshFlowersWreathPage = () => {
     <>
       <Header />
       <main>
+        
         <SectionTitleForPage {...titleProps} />
         <SectionTitleForDefaultPageDesktop {...titleProps} />
         <SectionFreshFlowersWreath array={freshFlowersWreathArray} />
