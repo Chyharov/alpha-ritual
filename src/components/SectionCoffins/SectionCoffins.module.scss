@@ -1,29 +1,32 @@
 @import '../../sass/utils/mixin';
 
 .sectionCoffinsWreaths {
-    margin-top: -150px;
-    padding-bottom: 80px;
+  margin-top: -150px;
+  padding-bottom: 80px;
 
-    @include mq(desk) {
-        display: none;
-    }
+  @include mq(tab) {
+    margin-top: 0px;
+  }
+
+  @include mq(desk) {
+    display: none;
+  }
 }
 
 .coffinsContainer {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    @include mq(desk) {
-     display: none;
-    }
-
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  @include mq(desk) {
+    display: none;
+  }
 }
 
 .coffinsDescriptionContainer {
-    padding: 10px;
-    outline: 1px solid var(--primaryTextColor);
+  padding: 10px;
+  outline: 1px solid var(--primaryTextColor);
 
-    @include mq(tab) {
-        padding: 20px;
-    }
+  @include mq(tab) {
+    padding: 20px;
+  }
 }

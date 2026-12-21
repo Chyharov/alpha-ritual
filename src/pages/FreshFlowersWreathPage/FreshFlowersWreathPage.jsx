@@ -1,8 +1,10 @@
+import { useMediaQuery } from 'react-responsive';
 import Header from '../../components/Header/Header';
 import SectionTitleForPage from '../../components/SectionTitleForPage/SectionTitleForPage';
+import SectionTitleForPageTablet from 'components/SectionTitleForPageTablet/SectionTitleForPageTablet';
 import SectionTitleForDefaultPageDesktop from 'components/SectionTitleForDefaultPageDesktop/SectionTitleForDefaultPageDesktop';
 import backgroundImgMobile from '../../images/freshFlowersWreath/freshFlowersWreathBackgroundMob.jpg';
-import backgroundImgTablet from 'images/freshFlowersWreath/freshWreathsBackgroundDesktopUpdate.png';
+import backgroundImgTablet from 'images/freshFlowersWreath/freshWreathsBackgroundTab.png';
 import backgroundImgDesktop from 'images/freshFlowersWreath/freshWreathsBackgroundDesktopUpdate.png';
 import SectionFreshFlowersWreath from 'components/SectionFreshFlowersWreath/SectionFreshFlowersWreath';
 import SectionFreshFlowersWreathDesktop from 'components/SectionFreshFlowersWreathDesktop/SectionFreshFlowersWreathDesktop';
@@ -309,13 +311,21 @@ const DescriptionForSectionGalleryDesktop = [
 ];
 
 const FreshFlowersWreathPage = () => {
+  const isTablet = useMediaQuery({ minWidth: 768, maxWidth: 1359.98 });
+  const isDesktop = useMediaQuery({ minWidth: 1360 });
+
   return (
     <>
       <Header />
       <main>
+        {isDesktop ? (
+          <SectionTitleForDefaultPageDesktop {...titleProps} />
+        ) : isTablet ? (
+          <SectionTitleForPageTablet {...titleProps} />
+        ) : (
+          <SectionTitleForPage {...titleProps} />
+        )}
         
-        <SectionTitleForPage {...titleProps} />
-        <SectionTitleForDefaultPageDesktop {...titleProps} />
         <SectionFreshFlowersWreath array={freshFlowersWreathArray} />
         <SectionFreshFlowersWreathDesktop />
         <SectionPreviewGalleyDesktop

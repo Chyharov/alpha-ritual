@@ -1,70 +1,73 @@
 @import '../../sass/utils/mixin';
 
 .sectionFreshFlowersWreath {
-    margin-top: -150px;
-    padding-bottom: 80px;
+  margin-top: -150px;
+  padding-bottom: 80px;
 
-    @include mq(desk) {
-        display: none;
-    }
+  @include mq(tab) {
+    margin-top: 0px;
+  }
+
+  @include mq(desk) {
+    display: none;
+  }
 }
 
 .wreathsContainer {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-
 .freshFlowersWreathPhotoContainer {
-    width: 100%;
-    padding: 8px 8px 24px 8px;
-    outline: 1px solid var(--secondaryTextColor);
-    border-radius: 8px;
-    margin-bottom: 24px;
+  width: 100%;
+  padding: 8px 8px 24px 8px;
+  outline: 1px solid var(--secondaryTextColor);
+  border-radius: 8px;
+  margin-bottom: 24px;
 
-    @include mq(tab) {
-        padding: 30px 10px 30px;
-    }
+  @include mq(tab) {
+    padding: 30px 10px 30px;
+  }
 }
 
 .containerForButtons {
-    width: 58.5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin: 0 auto;
+  width: 58.5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
 }
 
 .sliderPhoto {
-    width: 100%;
-    height: 100%;
-    border-radius: 8px;
-    margin-bottom: 32px;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  margin-bottom: 32px;
 }
 
 .buttonNavigation {
-    background-color: var(--backgroundColorDark);
-    border: 1px solid var(--secondaryTextColor);
-    border-radius: 16px;
-    padding: 11px;
-    cursor: pointer;
+  background-color: var(--backgroundColorDark);
+  border: 1px solid var(--secondaryTextColor);
+  border-radius: 16px;
+  padding: 11px;
+  cursor: pointer;
 
-    @include mq(tab) {
-        font-size: 25px;
-        padding: 10px;
-    }
+  @include mq(tab) {
+    font-size: 25px;
+    padding: 10px;
+  }
 }
 
 .buttonMoreDetails {
-    color: var(--secondaryTextColor);
-    border: 1px solid var(--hoverColorDark);
-    background-color: transparent;
-    border-radius: 8px;
-    padding-top: 14px;
-    padding-bottom: 14px;
-    width: 83.4%;
-    font-family: Open Sans SemiBold;
-    font-size: 14px;
-    line-height: 1.43;
+  color: var(--secondaryTextColor);
+  border: 1px solid var(--hoverColorDark);
+  background-color: transparent;
+  border-radius: 8px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  width: 83.4%;
+  font-family: Open Sans SemiBold;
+  font-size: 14px;
+  line-height: 1.43;
 }

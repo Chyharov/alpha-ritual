@@ -4,6 +4,10 @@
     margin-top: -150px;
     padding-bottom: 80px;
 
+    @include mq(tab) {
+        margin-top: 0px;
+    }
+
     @include mq(desk) {
         display: none;
     }
