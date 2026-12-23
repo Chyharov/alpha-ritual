@@ -1,7 +1,8 @@
 import Header from '../../components/Header/Header'
 import SectionArtificialWreath from '../../components/SectionArtificialWreath/SectionArtificialWreath'
 import SectionTitleForPage from 'components/SectionTitleForPage/SectionTitleForPage';
-import backgroundImgMobile from '../../images/artificialWreaths/backgroundArtificalWreathsMob.jpg'
+import backgroundImgMobile from '../../images/artificialWreaths/artificialWreathsBackgroundMobile.jpg'
+import backgroundImgTablet from '../../images/artificialWreaths/artificialWreathsBackgroundTablet.png'
 import backgroundImgDesktop from 'images/artificialWreaths/artificialWreathsBackgroundDesktopUpdate.png';
 import SectionTitleForDefaultPageDesktop from 'components/SectionTitleForDefaultPageDesktop/SectionTitleForDefaultPageDesktop';
 import SectionArtificialWreathDesktop from 'components/SectionArtificialWreathDesktop/SectionArtificialWreathDesktop';
@@ -11,6 +12,7 @@ const titleProps = {
   titleLink: 'Вінки',
   backgroundImgMobile: backgroundImgMobile,
   prevTitleLink: 'Додаткові послуги',
+  backgroundImgTablet: backgroundImgTablet,
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
   title: 'Вінок із штучних квітів',
