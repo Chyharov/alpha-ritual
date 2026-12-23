@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.6813344e.css",
-    "main.js": "./static/js/main.dd2cdc9d.js",
+    "main.js": "./static/js/main.9b5d95ff.js",
     "static/css/728.15542977.chunk.css": "./static/css/728.15542977.chunk.css",
     "static/js/728.89976f58.chunk.js": "./static/js/728.89976f58.chunk.js",
     "static/css/316.e108bdb9.chunk.css": "./static/css/316.e108bdb9.chunk.css",
@@ -14,8 +14,8 @@
     "static/js/383.f205b807.chunk.js": "./static/js/383.f205b807.chunk.js",
     "static/css/246.fb030714.chunk.css": "./static/css/246.fb030714.chunk.css",
     "static/js/246.0e195dc9.chunk.js": "./static/js/246.0e195dc9.chunk.js",
-    "static/css/933.26241a48.chunk.css": "./static/css/933.26241a48.chunk.css",
-    "static/js/933.b825fb06.chunk.js": "./static/js/933.b825fb06.chunk.js",
+    "static/css/523.f162c1ca.chunk.css": "./static/css/523.f162c1ca.chunk.css",
+    "static/js/523.17c2105b.chunk.js": "./static/js/523.17c2105b.chunk.js",
     "static/css/524.4788472c.chunk.css": "./static/css/524.4788472c.chunk.css",
     "static/js/524.5bf21de0.chunk.js": "./static/js/524.5bf21de0.chunk.js",
     "static/css/281.75ea80b8.chunk.css": "./static/css/281.75ea80b8.chunk.css",
@@ -193,6 +193,7 @@
     "static/media/freshFlowersWreathUpdate.jpg": "./static/media/freshFlowersWreathUpdate.119e975e6f8b19fc6122.jpg",
     "static/media/freshFlowersWreathDesktopUpdate11.jpg": "./static/media/freshFlowersWreathDesktopUpdate11.8eb9dfa1d62dd9c27eb0.jpg",
     "static/media/freshFlowersWreathUpdate11.jpg": "./static/media/freshFlowersWreathUpdate11.8eb9dfa1d62dd9c27eb0.jpg",
+    "static/media/artificialWreathsBackgroundTablet.png": "./static/media/artificialWreathsBackgroundTablet.3c7c1dd262dfbb5837bc.png",
     "static/media/funeralSetUpdate13.jpg": "./static/media/funeralSetUpdate13.83b776435d5d1b7ba8c6.jpg",
     "static/media/WreathsBackgroundTab.png": "./static/media/WreathsBackgroundTab.ed831e98b801c1137981.png",
     "static/media/funeralSetUpdate8.jpg": "./static/media/funeralSetUpdate8.b4dad864173e00df5207.jpg",
@@ -320,6 +321,7 @@
     "static/media/coffinsElitePriceUpdate27.jpg": "./static/media/coffinsElitePriceUpdate27.bde3f20583183ad2a5d6.jpg",
     "static/media/coffinsElitePriceUpdate26.jpg": "./static/media/coffinsElitePriceUpdate26.aa33c497c40cd019bb96.jpg",
     "static/media/coffinsElitePriceUpdate24.jpg": "./static/media/coffinsElitePriceUpdate24.d64948cc7a1794acae49.jpg",
+    "static/media/artificialWreathsBackgroundMobile.jpg": "./static/media/artificialWreathsBackgroundMobile.ca081038736fc869b27a.jpg",
     "static/media/artificialWreathsImageListDescriptionUpdate.png": "./static/media/artificialWreathsImageListDescriptionUpdate.67c06ef246092609cdda.png",
     "static/media/coffinsEconomPriceUpdate7.jpg": "./static/media/coffinsEconomPriceUpdate7.86641a08494715a4c4f5.jpg",
     "static/media/freshFlowersWreathDesktopHeroPicture.jpg": "./static/media/freshFlowersWreathDesktopHeroPicture.20ec1b6085f360fc046b.jpg",
@@ -364,7 +366,6 @@
     "static/media/blackMercedesUpdate5.webp": "./static/media/blackMercedesUpdate5.1c8b32249ffe9edd9e14.webp",
     "static/media/blackMercedesUpdate8.webp": "./static/media/blackMercedesUpdate8.f0b0189cd0f3a86fad4e.webp",
     "static/media/blackMercedesUpdate7.webp": "./static/media/blackMercedesUpdate7.d7a160ac987b7a525c9e.webp",
-    "static/media/backgroundArtificalWreathsMob.jpg": "./static/media/backgroundArtificalWreathsMob.1feeec6205dba175cd5c.jpg",
     "static/media/fronImgMakingFuneralWreathSecondUpdate.jpg": "./static/media/fronImgMakingFuneralWreathSecondUpdate.6ba267d10fb252f0e1fd.jpg",
     "static/media/aboutCompanyBackgroundTab.jpg": "./static/media/aboutCompanyBackgroundTab.8998d05ad7763cbcba23.jpg",
     "static/media/WreathsBackgroundMob.jpg": "./static/media/WreathsBackgroundMob.3b700ae7fd5c82b23a20.jpg",
@@ -398,7 +399,7 @@
     "static/media/arrowRight.svg": "./static/media/arrowRight.b9c84fae764af70935f7733002b2b213.svg",
     "static/media/SectionRitualServicesRectangle.svg": "./static/media/SectionRitualServicesRectangle.d6aa688f39b11507c52a5767a767d156.svg",
     "main.6813344e.css.map": "./static/css/main.6813344e.css.map",
-    "main.dd2cdc9d.js.map": "./static/js/main.dd2cdc9d.js.map",
+    "main.9b5d95ff.js.map": "./static/js/main.9b5d95ff.js.map",
     "728.15542977.chunk.css.map": "./static/css/728.15542977.chunk.css.map",
     "728.89976f58.chunk.js.map": "./static/js/728.89976f58.chunk.js.map",
     "316.e108bdb9.chunk.css.map": "./static/css/316.e108bdb9.chunk.css.map",
@@ -411,8 +412,8 @@
     "383.f205b807.chunk.js.map": "./static/js/383.f205b807.chunk.js.map",
     "246.fb030714.chunk.css.map": "./static/css/246.fb030714.chunk.css.map",
     "246.0e195dc9.chunk.js.map": "./static/js/246.0e195dc9.chunk.js.map",
-    "933.26241a48.chunk.css.map": "./static/css/933.26241a48.chunk.css.map",
-    "933.b825fb06.chunk.js.map": "./static/js/933.b825fb06.chunk.js.map",
+    "523.f162c1ca.chunk.css.map": "./static/css/523.f162c1ca.chunk.css.map",
+    "523.17c2105b.chunk.js.map": "./static/js/523.17c2105b.chunk.js.map",
     "524.4788472c.chunk.css.map": "./static/css/524.4788472c.chunk.css.map",
     "524.5bf21de0.chunk.js.map": "./static/js/524.5bf21de0.chunk.js.map",
     "281.75ea80b8.chunk.css.map": "./static/css/281.75ea80b8.chunk.css.map",
@@ -463,6 +464,6 @@
   },
   "entrypoints": [
     "static/css/main.6813344e.css",
-    "static/js/main.dd2cdc9d.js"
+    "static/js/main.9b5d95ff.js"
   ]
 }
