@@ -8,13 +8,13 @@
   z-index: 8;
   padding-top: 16px;
   padding-bottom: 16px;
-  outline: 1px solid var(--primaryTextColor);
+  border-bottom: 1px solid var(--primaryTextColor);
   z-index: 1000;
 
   @include mq(tab) {
     padding-top: 20px;
     padding-bottom: 20px;
-    outline: 1px solid var(--secondaryTextColor);
+    border-bottom: 1px solid var(--secondaryTextColor);
   }
 }
 

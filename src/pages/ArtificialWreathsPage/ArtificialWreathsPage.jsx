@@ -1,9 +1,11 @@
+import { useMediaQuery } from 'react-responsive';
 import Header from '../../components/Header/Header'
 import SectionArtificialWreath from '../../components/SectionArtificialWreath/SectionArtificialWreath'
-import SectionTitleForPage from 'components/SectionTitleForPage/SectionTitleForPage';
 import backgroundImgMobile from '../../images/artificialWreaths/artificialWreathsBackgroundMobile.jpg'
 import backgroundImgTablet from '../../images/artificialWreaths/artificialWreathsBackgroundTablet.png'
 import backgroundImgDesktop from 'images/artificialWreaths/artificialWreathsBackgroundDesktopUpdate.png';
+import SectionTitleForPage from 'components/SectionTitleForPage/SectionTitleForPage';
+import SectionTitleForPageTablet from 'components/SectionTitleForPageTablet/SectionTitleForPageTablet';
 import SectionTitleForDefaultPageDesktop from 'components/SectionTitleForDefaultPageDesktop/SectionTitleForDefaultPageDesktop';
 import SectionArtificialWreathDesktop from 'components/SectionArtificialWreathDesktop/SectionArtificialWreathDesktop';
 import Footer from 'components/Footer/Footer';
@@ -45,12 +47,19 @@ const titleForGallery = 'Вінки із штучних квітів';
 const titleForModalWindow = 'Вінки із штучних квітів';
 
 const ArtificialWreathsPage = () => {
+  const isTablet = useMediaQuery({ minWidth: 768, maxWidth: 1359.98 });
+  const isDesktop = useMediaQuery({ minWidth: 1360 });
   return (
     <>
       <Header />
-        <main>
-          <SectionTitleForPage {...titleProps} />
+      <main>
+        {isDesktop ? (
           <SectionTitleForDefaultPageDesktop {...titleProps} />
+        ) : isTablet ? (
+          <SectionTitleForPageTablet {...titleProps} />
+        ) : (
+          <SectionTitleForPage {...titleProps} />
+        )}
           <SectionArtificialWreath />
           <SectionArtificialWreathDesktop array={ArtificialWreathsPictureList} buttonDescription={buttonDescription} link={link} titleForGallery={titleForGallery} titleForModalWindow={titleForModalWindow} />
         </main>
