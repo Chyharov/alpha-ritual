@@ -1,8 +1,11 @@
+import { useMediaQuery } from 'react-responsive';
 import Header from 'components/Header/Header';
 import SectionTitleForPage from 'components/SectionTitleForPage/SectionTitleForPage';
+import SectionTitleForPageTablet from 'components/SectionTitleForPageTablet/SectionTitleForPageTablet';
 import SectionTitleForDefaultPageDesktop from 'components/SectionTitleForDefaultPageDesktop/SectionTitleForDefaultPageDesktop';
-import backgroundImgDesktop from 'images/coffins/coffinsBackgroundDesktopUpdate.png';
 import backgroundImgMobile from 'images/coffins/backgroundCoffinsMob.jpg';
+import backgroundImgTablet from 'images/coffins/coffinsBackgroundTablet.png';
+import backgroundImgDesktop from 'images/coffins/coffinsBackgroundDesktopUpdate.png';
 import SectionCoffins from 'components/SectionCoffins/SectionCoffins';
 import SectionNeedHelp from 'components/SectionNeedHelp/SectionNeedHelp';
 import SectionStandartCoffinsDesktop from 'components/SectionStandartCoffinsDesktop/SectionStandartCoffinsDesktop';
@@ -12,8 +15,10 @@ import Footer from 'components/Footer/Footer';
 
 const titleProps = {
   titleLink: 'Труни',
-  backgroundImgMobile: backgroundImgMobile,
+  prevTitle: 'Додаткові послуги',
   prevTitleLink: 'Додаткові послуги',
+  backgroundImgMobile: backgroundImgMobile,
+    backgroundImgTablet: backgroundImgTablet,
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
   title: 'Труни',
@@ -101,14 +106,19 @@ const economTitleForGallery = 'Економ труни';
 const economTitleForModalWindow = 'Економ труни';
 
 const CoffinsPage = () => {
+  const isTablet = useMediaQuery({ minWidth: 768, maxWidth: 1359.98 });
+  const isDesktop = useMediaQuery({ minWidth: 1360 });
   return (
     <>
       <Header />
       <main>
-        <SectionTitleForPage {...titleProps} />
-        <SectionTitleForDefaultPageDesktop
-          {...titleProps}
-        />
+        {isDesktop ? (
+          <SectionTitleForDefaultPageDesktop {...titleProps} />
+        ) : isTablet ? (
+          <SectionTitleForPageTablet {...titleProps} />
+        ) : (
+          <SectionTitleForPage {...titleProps} />
+        )}
         <SectionCoffins />
         <SectionNeedHelp />
         <SectionEliteCoffinsDesktop
