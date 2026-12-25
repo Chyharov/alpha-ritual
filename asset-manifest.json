@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "./static/css/main.6813344e.css",
-    "main.js": "./static/js/main.54cf2ae8.js",
+    "main.js": "./static/js/main.0b7bf8b2.js",
     "static/css/728.b851d4c9.chunk.css": "./static/css/728.b851d4c9.chunk.css",
     "static/js/728.89976f58.chunk.js": "./static/js/728.89976f58.chunk.js",
     "static/css/316.cbe97a23.chunk.css": "./static/css/316.cbe97a23.chunk.css",
     "static/js/316.d76d0098.chunk.js": "./static/js/316.d76d0098.chunk.js",
-    "static/css/616.6504cac8.chunk.css": "./static/css/616.6504cac8.chunk.css",
-    "static/js/616.41a2643f.chunk.js": "./static/js/616.41a2643f.chunk.js",
+    "static/css/586.77649696.chunk.css": "./static/css/586.77649696.chunk.css",
+    "static/js/586.a7176f7d.chunk.js": "./static/js/586.a7176f7d.chunk.js",
     "static/css/241.52a6eafc.chunk.css": "./static/css/241.52a6eafc.chunk.css",
     "static/js/241.6ab4d902.chunk.js": "./static/js/241.6ab4d902.chunk.js",
     "static/css/383.21248e95.chunk.css": "./static/css/383.21248e95.chunk.css",
@@ -342,6 +342,7 @@
     "static/media/crosses10.jpg": "./static/media/crosses10.aaa690d91e5fcfdced39.jpg",
     "static/media/crosses12.jpg": "./static/media/crosses12.840cab318c1bd702c725.jpg",
     "static/media/photo_2024-11-18_09-56-11.jpg": "./static/media/photo_2024-11-18_09-56-11.b0896632d3613fcc9fbe.jpg",
+    "static/media/coffinsBackgroundTablet.png": "./static/media/coffinsBackgroundTablet.d752bd960e76990fdf07.png",
     "static/media/photo_2024-11-18_09-56-11 (2).jpg": "./static/media/photo_2024-11-18_09-56-11 (2).0e213f2e0686528604f3.jpg",
     "static/media/photo_2024-11-18_09-56-10 (4).jpg": "./static/media/photo_2024-11-18_09-56-10 (4).1eba10d670f0be522a39.jpg",
     "static/media/photo_2024-11-18_09-56-10 (3).jpg": "./static/media/photo_2024-11-18_09-56-10 (3).290b8143df6954e14e39.jpg",
@@ -399,13 +400,13 @@
     "static/media/arrowRight.svg": "./static/media/arrowRight.b9c84fae764af70935f7733002b2b213.svg",
     "static/media/SectionRitualServicesRectangle.svg": "./static/media/SectionRitualServicesRectangle.d6aa688f39b11507c52a5767a767d156.svg",
     "main.6813344e.css.map": "./static/css/main.6813344e.css.map",
-    "main.54cf2ae8.js.map": "./static/js/main.54cf2ae8.js.map",
+    "main.0b7bf8b2.js.map": "./static/js/main.0b7bf8b2.js.map",
     "728.b851d4c9.chunk.css.map": "./static/css/728.b851d4c9.chunk.css.map",
     "728.89976f58.chunk.js.map": "./static/js/728.89976f58.chunk.js.map",
     "316.cbe97a23.chunk.css.map": "./static/css/316.cbe97a23.chunk.css.map",
     "316.d76d0098.chunk.js.map": "./static/js/316.d76d0098.chunk.js.map",
-    "616.6504cac8.chunk.css.map": "./static/css/616.6504cac8.chunk.css.map",
-    "616.41a2643f.chunk.js.map": "./static/js/616.41a2643f.chunk.js.map",
+    "586.77649696.chunk.css.map": "./static/css/586.77649696.chunk.css.map",
+    "586.a7176f7d.chunk.js.map": "./static/js/586.a7176f7d.chunk.js.map",
     "241.52a6eafc.chunk.css.map": "./static/css/241.52a6eafc.chunk.css.map",
     "241.6ab4d902.chunk.js.map": "./static/js/241.6ab4d902.chunk.js.map",
     "383.21248e95.chunk.css.map": "./static/css/383.21248e95.chunk.css.map",
@@ -464,6 +465,6 @@
   },
   "entrypoints": [
     "static/css/main.6813344e.css",
-    "static/js/main.54cf2ae8.js"
+    "static/js/main.0b7bf8b2.js"
   ]
 }
