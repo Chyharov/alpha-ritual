@@ -59,9 +59,8 @@ const buttonDescription = 'Переглянути всі';
 const titleForGallery = 'Вінки із живих квітів';
 
 const titleProps = {
-  titleLink: 'Урни для праху',
+  prevTitle: 'Додаткові послуги',
   backgroundImgMobile: backgroundImgMobile,
-  prevTitleLink: 'Додаткові послуги',
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
   title: 'Урни для праху',

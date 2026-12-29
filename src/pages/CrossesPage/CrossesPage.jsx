@@ -96,9 +96,8 @@ const CrossesPictureList = [
 ];
 
 const titleProps = {
-  titleLink: 'Хрести',
   backgroundImgMobile: backgroundImgMobile,
-  prevTitleLink: 'Додаткові послуги',
+  prevTitle: 'Додаткові послуги',
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
   title: 'Хрести',

@@ -12,8 +12,7 @@ import SectionPreviewGalleyDesktop from 'components/SectionPreviewGalleyDesktop/
 import Footer from 'components/Footer/Footer';
 
 const titleProps = {
-  titleLink: 'Вінки',
-  prevTitleLink: 'Додаткові послуги',
+  prevTitle: 'Вінки',
   backgroundImgMobile: backgroundImgMobile,
   backgroundImgTablet: backgroundImgTablet,
   backgroundImgDesktop: backgroundImgDesktop,

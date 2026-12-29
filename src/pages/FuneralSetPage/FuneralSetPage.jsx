@@ -9,9 +9,8 @@ import SectionPreviewGalleyDesktop from 'components/SectionPreviewGalleyDesktop/
 import Footer from 'components/Footer/Footer';
 
 const titleProps = {
-  titleLink: 'Поховальний набір',
   backgroundImgMobile: backgroundImgMobile,
-  prevTitleLink: 'Додаткові послуги',
+  prevTitle: 'Додаткові послуги',
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
   title: 'Поховальний набір',

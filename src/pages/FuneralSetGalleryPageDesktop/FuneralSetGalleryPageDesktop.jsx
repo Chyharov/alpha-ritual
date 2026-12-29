@@ -5,8 +5,7 @@ import SectionGalleryForDesktop from 'components/SectionGalleryForDesktop/Sectio
 import Footer from 'components/Footer/Footer';
 
 const titleProps = {
-  titleLink: 'Поховальний набір',
-  prevTitleLink: 'Додаткові послуги',
+  prevTitle: 'Поховальний набір',
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
   title: 'Поховальний набір',

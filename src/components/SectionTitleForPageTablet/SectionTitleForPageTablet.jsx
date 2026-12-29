@@ -5,7 +5,7 @@ import Blur from 'components/Blur/Blur';
 import line from '../../images/TitleForPage/Line6.svg';
 import s from './SectionTitleForPageTablet.module.scss';
 
-const SectionTitleForPageTablet = ({ prevTitle, title, backgroundImgTablet, prevLink }) => {
+const SectionTitleForPageTablet = ({ prevTitle, title, backgroundImgTablet, prevLink, description }) => {
   return (
     <section className={s.SectionTitleForPageTablet}>
       <div className={s.bgimg}>
@@ -22,7 +22,7 @@ const SectionTitleForPageTablet = ({ prevTitle, title, backgroundImgTablet, prev
             <h2 className={s.description}>похоронний дім</h2>
           </div>
           
-          <p className={'description ' + s.descriptionForTitle}>Похоронний дім Альфа має у своєму розпорядженні всі необхідні товари та послуги, що дозволяють проводити поховання або кремацію будь-якого рівня.</p>
+          <p className={'description ' + s.descriptionForTitle}>{description}</p>
         
           <div className={s.lineContainer}>
             <img className={s.lineImage} src={lineBottom} alt="line" />

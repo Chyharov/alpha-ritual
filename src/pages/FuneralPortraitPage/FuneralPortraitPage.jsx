@@ -8,9 +8,8 @@ import SectionFuneralPortraitDesktop from 'components/SectionFuneralPortraitDesk
 import Footer from 'components/Footer/Footer';
 
 const titleProps = {
-  titleLink: 'Портрет на поховання',
   backgroundImgMobile: backgroundImgMobile,
-  prevTitleLink: 'Додаткові послуги',
+  prevTitle: 'Додаткові послуги',
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
   title: 'Портрет на поховання',

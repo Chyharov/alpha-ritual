@@ -6,8 +6,7 @@ import line from '../../images/TitleForPage/Line6.svg';
 import s from './SectionTitleForDefaultPageDesktop.module.scss';
 
 const SectionTitleForDefaultPageDesktop = ({
-  prevTitleLink,
-  titleLink,
+  prevTitle,
   backgroundImgDesktop,
   prevLink,
   title,
@@ -21,10 +20,10 @@ const SectionTitleForDefaultPageDesktop = ({
         <div className={'container ' + s.titleImg__container}>
           <div className={s.linksContainer}>
             <Link to={prevLink} className="links">
-              {prevTitleLink}
+              {prevTitle}
             </Link>
             <img className={s.titleLine} src={line} alt="line" />
-            <p className="linksIsActive">{titleLink}</p>
+            <p className="linksIsActive">{title}</p>
           </div>
 
           <h2 className="title" style={{ marginBottom: '40px' }}>

@@ -6,9 +6,8 @@ import SectionGalleryForDesktop from '../../components/SectionGalleryForDesktop/
 import Footer from 'components/Footer/Footer';
 
 const titleProps = {
-  titleLink: 'Вінки',
+  prevTitle: 'Вінки',
   backgroundImgMobile: backgroundImgMobile,
-  prevTitleLink: 'Додаткові послуги',
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
   title: 'Вінок із штучних квітів',

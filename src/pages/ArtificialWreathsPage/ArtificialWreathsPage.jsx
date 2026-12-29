@@ -11,9 +11,8 @@ import SectionArtificialWreathDesktop from 'components/SectionArtificialWreathDe
 import Footer from 'components/Footer/Footer';
 
 const titleProps = {
-  titleLink: 'Вінки',
+  prevTitle: 'Додаткові послуги',
   backgroundImgMobile: backgroundImgMobile,
-  prevTitleLink: 'Додаткові послуги',
   backgroundImgTablet: backgroundImgTablet,
   backgroundImgDesktop: backgroundImgDesktop,
   prevLink: '/additionalservices',
